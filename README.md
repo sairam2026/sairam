@@ -1,4 +1,5 @@
-#👋 Hi, I'm Sai Ram, a Final Year Electronics and Communication Engineering (ECE) student passionate about Embedded Systems, IoT, and Firmware Development. I enjoy building smart devices and real-world solutions using microcontrollers, sensors, and communication technologies.
+# introduction:
+👋 Hi, I'm Sai Ram, a Final Year Electronics and Communication Engineering (ECE) student passionate about Embedded Systems, IoT, and Firmware Development. I enjoy building smart devices and real-world solutions using microcontrollers, sensors, and communication technologies.
 # 💫 About Me:
 🔭 I'm currently working on<br><br>IoT-based Smart Bus Tracking System<br>ESP32 and STM32 Embedded Projects<br>Real-Time Monitoring Systems<br><br>👯 I'm looking to collaborate on<br><br>Embedded Systems Projects<br>IoT Applications<br>Open Source Hardware Projects<br><br>🤝 I'm looking for help with<br><br>RTOS Development<br>Advanced STM32 Programming<br>Embedded Linux<br><br>🌱 I'm currently learning<br><br>Embedded C<br>FreeRTOS<br>ESP32 & STM32<br>PCB Design using KiCad<br><br>💬 Ask me about<br><br>Embedded Systems<br>Arduino & ESP32<br>IoT Projects<br>Electronics and Sensors<br><br>⚡ Fun fact<br><br>I love turning ideas into working hardware prototypes and learning new technologies every day.
 
